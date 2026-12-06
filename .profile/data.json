@@ -1,0 +1,749 @@
+{
+ "key": "3d83349d",
+ "stars": 291,
+ "contributions": 238,
+ "repos": 61,
+ "followers": 446,
+ "languages": [
+  [
+   "Java",
+   38132152
+  ],
+  [
+   "Kotlin",
+   10588491
+  ],
+  [
+   "Dart",
+   1367946
+  ],
+  [
+   "HTML",
+   630992
+  ],
+  [
+   "JavaScript",
+   622886
+  ],
+  [
+   "Python",
+   513338
+  ],
+  [
+   "Vue",
+   259588
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 3,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "OpenTune-Web",
+   "url": "https://github.com/Arturo254/OpenTune-Web",
+   "text": "OpenTune Official Website",
+   "fork": false,
+   "stars": 101,
+   "language": "HTML",
+   "topics": [
+    "html5",
+    "javascript",
+    "tailwindcss",
+    "website",
+    "netlify-deployment",
+    "openai"
+   ]
+  },
+  {
+   "name": "Basic-Tools",
+   "url": "https://github.com/Arturo254/Basic-Tools",
+   "text": "HERRAMIENTAS BÁSICAS EN TERMUX",
+   "fork": false,
+   "stars": 8,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Wifi-Password-Crack",
+   "url": "https://github.com/Arturo254/Wifi-Password-Crack",
+   "text": "Herramienta en python para sacar la contraseña del wifi en WINDOWS",
+   "fork": false,
+   "stars": 12,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Awesomewm-Arch",
+   "url": "https://github.com/Arturo254/Awesomewm-Arch",
+   "text": "Una personalización para tu Arch Linux ( o cualquier Distro basada en Arch)",
+   "fork": false,
+   "stars": 8,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Mac-OS-Theme",
+   "url": "https://github.com/Arturo254/Mac-OS-Theme",
+   "text": "Puedes Disfrutar de la experiencia de Mac OS Ventura en tu Ubuntu , debian (O cualquier Distro Basada en Debian)",
+   "fork": false,
+   "stars": 4,
+   "language": "Shell",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "OpenTune-Web",
+   "url": "https://github.com/Arturo254/OpenTune-Web",
+   "text": "OpenTune Official Website",
+   "fork": false,
+   "stars": 101,
+   "language": "HTML",
+   "topics": [
+    "html5",
+    "javascript",
+    "tailwindcss",
+    "website",
+    "netlify-deployment",
+    "openai"
+   ]
+  },
+  {
+   "name": "opentune_desktop",
+   "url": "https://github.com/Arturo254/opentune_desktop",
+   "text": "Un cliente de YouTube Music con Material Design 3, para Windows y Linux",
+   "fork": false,
+   "stars": 17,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "Open-Tune",
+   "url": "https://github.com/Arturo254/Open-Tune",
+   "text": "Cliente Avanzado de YouTube Music con Material Design 3 para Android",
+   "fork": false,
+   "stars": 13,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Wifi-Password-Crack",
+   "url": "https://github.com/Arturo254/Wifi-Password-Crack",
+   "text": "Herramienta en python para sacar la contraseña del wifi en WINDOWS",
+   "fork": false,
+   "stars": 12,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Fb-Report",
+   "url": "https://github.com/Arturo254/Fb-Report",
+   "text": "Fb-Report es una herramienta programada en python para reportar cuentas de Facebook mediante bots Automatizados",
+   "fork": false,
+   "stars": 12,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Awesomewm-Arch",
+   "url": "https://github.com/Arturo254/Awesomewm-Arch",
+   "text": "Una personalización para tu Arch Linux ( o cualquier Distro basada en Arch)",
+   "fork": false,
+   "stars": 8,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Basic-Tools",
+   "url": "https://github.com/Arturo254/Basic-Tools",
+   "text": "HERRAMIENTAS BÁSICAS EN TERMUX",
+   "fork": false,
+   "stars": 8,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "win-tools",
+   "url": "https://github.com/Arturo254/win-tools",
+   "text": "Herramientas utiles para  Windows 7,8,10,11",
+   "fork": false,
+   "stars": 7,
+   "language": "PowerShell",
+   "topics": []
+  },
+  {
+   "name": "ArPhish",
+   "url": "https://github.com/Arturo254/ArPhish",
+   "text": "Arphish es una sencilla herramienta de Phishing para Distribuciónes linux (eso incluye Termux)",
+   "fork": false,
+   "stars": 6,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Termux-Hacking",
+   "url": "https://github.com/Arturo254/Termux-Hacking",
+   "text": "Esta es una guia basica para usar termux",
+   "fork": false,
+   "stars": 5,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "bash.bashrc",
+   "url": "https://github.com/Arturo254/bash.bashrc",
+   "text": "Archivo de configuración para Termux",
+   "fork": false,
+   "stars": 5,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "IP-TRACER",
+   "url": "https://github.com/Arturo254/IP-TRACER",
+   "text": "Para saber información necesaria de una dirección IP (OJO NO DOXEA)",
+   "fork": false,
+   "stars": 5,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "OpenTuneAPI",
+   "url": "https://github.com/Arturo254/OpenTuneAPI",
+   "text": "",
+   "fork": false,
+   "stars": 4,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "PBSU-Addon-3ds",
+   "url": "https://github.com/Arturo254/PBSU-Addon-3ds",
+   "text": "Extension para blender compatible con 3ds para las nuevas versiones de blender",
+   "fork": false,
+   "stars": 4,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "AndroidIDE",
+   "url": "https://github.com/Arturo254/AndroidIDE",
+   "text": "AndroidIDE es un IDE para Android para desarrollar aplicaciones de Android con todas las funciones.",
+   "fork": false,
+   "stars": 4,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Mac-OS-Theme",
+   "url": "https://github.com/Arturo254/Mac-OS-Theme",
+   "text": "Puedes Disfrutar de la experiencia de Mac OS Ventura en tu Ubuntu , debian (O cualquier Distro Basada en Debian)",
+   "fork": false,
+   "stars": 4,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Python-Server",
+   "url": "https://github.com/Arturo254/Python-Server",
+   "text": "Crea un servirdor local usando python",
+   "fork": false,
+   "stars": 4,
+   "language": "Shell",
+   "topics": [
+    "python-server"
+   ]
+  },
+  {
+   "name": "DDOS-ATTACK",
+   "url": "https://github.com/Arturo254/DDOS-ATTACK",
+   "text": "ATAQUE DDOS SIN NECESIDAD DE UNA BOTNET OCUPANDO SOLO LA VELOCIDAD DE SU INTERNET",
+   "fork": false,
+   "stars": 4,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "TermuxTheme",
+   "url": "https://github.com/Arturo254/TermuxTheme",
+   "text": "PERSONALIZA EL BANNER DE TU TERMUX CON ESTA INCREÍBLE HERRAMIENTA",
+   "fork": false,
+   "stars": 4,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Tools",
+   "url": "https://github.com/Arturo254/Tools",
+   "text": "Tools, Instala paquetes como python, metasploit etc",
+   "fork": false,
+   "stars": 4,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Office-Tool-Plus",
+   "url": "https://github.com/Arturo254/Office-Tool-Plus",
+   "text": "About Office Tool Plus localization projects.",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Ransomware",
+   "url": "https://github.com/Arturo254/Ransomware",
+   "text": "Ranson-py  es un proyecto que fue escrito para mostrar lo fácil que es crear código extremadamente malicioso,el ransomware está diseñado para secuestrar los archivos más queridos de la víctima demandando grandes cantidades de dinero para desbloquearlos.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ApkTool-Termux",
+   "url": "https://github.com/Arturo254/ApkTool-Termux",
+   "text": "Apktool para Termux (Debian)",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Find-UserName",
+   "url": "https://github.com/Arturo254/Find-UserName",
+   "text": "Tool to find a person's username",
+   "fork": false,
+   "stars": 3,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "debian-termux",
+   "url": "https://github.com/Arturo254/debian-termux",
+   "text": "Quisieras tener debian en tu termux?, con esta herramienta lo podrás hacer",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Autocomplete",
+   "url": "https://github.com/Arturo254/Autocomplete",
+   "text": "Este repositorio sirve para darle un Aspecto más bonito a tu TERMUX,utilizando zzh para  acompletar comandos",
+   "fork": false,
+   "stars": 3,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Shorten-Url",
+   "url": "https://github.com/Arturo254/Shorten-Url",
+   "text": "ACORTAR URL",
+   "fork": false,
+   "stars": 3,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Canvas-Artwork",
+   "url": "https://github.com/Arturo254/Canvas-Artwork",
+   "text": "Canvas for OpenTune",
+   "fork": false,
+   "stars": 2,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "OpenStore",
+   "url": "https://github.com/Arturo254/OpenStore",
+   "text": "Prototipo basico de tienda de aplicaciones con buscador",
+   "fork": false,
+   "stars": 2,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "Numl-Framework",
+   "url": "https://github.com/Arturo254/Numl-Framework",
+   "text": "Numl  es un Framework de css , con un diseño Elegante y minimalista",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "DeepFake",
+   "url": "https://github.com/Arturo254/DeepFake",
+   "text": "DeepFake (Usarlo  Con Responsabilidad)",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Mask-Link",
+   "url": "https://github.com/Arturo254/Mask-Link",
+   "text": "Disfraza tu url",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Arturo254",
+   "url": "https://github.com/Arturo254/Arturo254",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Cloudfared",
+   "url": "https://github.com/Arturo254/Cloudfared",
+   "text": "Convierte tu localhost en público utilizando cloudflared",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Web-Scan",
+   "url": "https://github.com/Arturo254/Web-Scan",
+   "text": "Web Scan, es una herramienta para dar toda la información posible tanto pública como privada de una página web",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "cyberphish",
+   "url": "https://github.com/Arturo254/cyberphish",
+   "text": "Cyberphish es un repositorio de práctica de p¡shing,",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Shark",
+   "url": "https://github.com/Arturo254/Shark",
+   "text": "Herramienta de phishing para Termux/ Linux",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "REMOVED-BANNER",
+   "url": "https://github.com/Arturo254/REMOVED-BANNER",
+   "text": "esta herramienta remueve el banner de Termux",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "T-root",
+   "url": "https://github.com/Arturo254/T-root",
+   "text": "EMULA EL ROOT (SOLO LO EMULA) PARÁ AQUELLAS HERRAMIENTAS QUE NECESITEN ROOT",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "build-HM",
+   "url": "https://github.com/Arturo254/build-HM",
+   "text": "Repository for building HM",
+   "fork": true,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "fdroiddata",
+   "url": "https://github.com/Arturo254/fdroiddata",
+   "text": "Data for the main F-Droid repository.",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "BeerCSS",
+   "url": "https://github.com/Arturo254/BeerCSS",
+   "text": "Build material design interfaces in record time... without stress for devs...",
+   "fork": false,
+   "stars": 1,
+   "language": "Vue",
+   "topics": []
+  },
+  {
+   "name": "CodeCap",
+   "url": "https://github.com/Arturo254/CodeCap",
+   "text": "📸 Take beautiful screenshots of your code in VS Code!",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "open-source",
+    "vscode",
+    "vscode-extension",
+    "codecap"
+   ]
+  },
+  {
+   "name": "zish",
+   "url": "https://github.com/Arturo254/zish",
+   "text": "Una pequeña confirmación de iconos para el tema \"Zish\" de oh my fish",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "tmux",
+   "url": "https://github.com/Arturo254/tmux",
+   "text": "Una nueva interfaz de tmux",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "NeoVim-Vs",
+   "url": "https://github.com/Arturo254/NeoVim-Vs",
+   "text": "Una modificacion de vim (nvim) para hacer mas sencillo su manejo",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Hide-Url",
+   "url": "https://github.com/Arturo254/Hide-Url",
+   "text": "HIDE-URL, disfraza tu url maliciosa",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Reverse_shell",
+   "url": "https://github.com/Arturo254/Reverse_shell",
+   "text": "Create a reverse shell, using python",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Ccrypt",
+   "url": "https://github.com/Arturo254/Ccrypt",
+   "text": "Herramienta de encriptacion de archivos y carpetas",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Hollywood",
+   "url": "https://github.com/Arturo254/Hollywood",
+   "text": "Simula ser un hacker como las películas de hollywood con este increíble script",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Lolcat",
+   "url": "https://github.com/Arturo254/Lolcat",
+   "text": "LOLCAT ES UNA HERRAMIENTA PARA DEJAR MÁS BONITA TU TERMINAL",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Chmod-permisos",
+   "url": "https://github.com/Arturo254/Chmod-permisos",
+   "text": "Este solo es un script que te ayuda a saber los permisos que le puedes dar a cada archivo y/o carpeta",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Termux-login",
+   "url": "https://github.com/Arturo254/Termux-login",
+   "text": "Advanced login system for termux",
+   "fork": true,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "T.Update",
+   "url": "https://github.com/Arturo254/T.Update",
+   "text": "T.Update  es un repositorio para actualizar tu termux a la última versión disponible",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Ngrok",
+   "url": "https://github.com/Arturo254/Ngrok",
+   "text": "Ngrok modificado y apto para Termux ya que otras versiones no funcionan",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Tunnel",
+   "url": "https://github.com/Arturo254/Tunnel",
+   "text": "Es una herramienta basada en ngrok para temux, hace tu localhost público gracias a ngrok",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Falsify-master",
+   "url": "https://github.com/Arturo254/Falsify-master",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "MetasploitFramework",
+   "url": "https://github.com/Arturo254/MetasploitFramework",
+   "text": "Metasploit Framework para termux",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Payload-Word",
+   "url": "https://github.com/Arturo254/Payload-Word",
+   "text": "Inspired by mdts-follina vulnerability",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "LabPhish",
+   "url": "https://github.com/Arturo254/LabPhish",
+   "text": "Herramienta de phishing controlado  !USO EDUCATIVO¡",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Clock",
+   "url": "https://github.com/Arturo254/Clock",
+   "text": "Clock es un simple pero elegante reloj para tu terminal linux",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  }
+ ]
+}

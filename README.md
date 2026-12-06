@@ -8,9 +8,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Arturo254/OpenTune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-opentune-dark.svg"><img src="assets/project-opentune-light.svg" width="49%" alt="OpenTune"></picture></a>&nbsp;<a href="https://github.com/Arturo254/OpenTune-Web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-opentune-web-dark.svg"><img src="assets/project-opentune-web-light.svg" width="49%" alt="OpenTune-Web"></picture></a>
+<a href="https://github.com/Arturo254/OpenTune-Web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-opentune-web-dark.svg"><img src="assets/project-opentune-web-light.svg" width="49%" alt="OpenTune-Web"></picture></a>&nbsp;<a href="https://github.com/Arturo254/Basic-Tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-basic-tools-dark.svg"><img src="assets/project-basic-tools-light.svg" width="49%" alt="Basic-Tools"></picture></a>
 
-<a href="https://github.com/Arturo254/opentune_desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-opentune-desktop-dark.svg"><img src="assets/project-opentune-desktop-light.svg" width="49%" alt="opentune_desktop"></picture></a>&nbsp;<a href="https://github.com/Arturo254/Open-Tune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-open-tune-dark.svg"><img src="assets/project-open-tune-light.svg" width="49%" alt="Open-Tune"></picture></a>
+<a href="https://github.com/Arturo254/Wifi-Password-Crack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wifi-password-crack-dark.svg"><img src="assets/project-wifi-password-crack-light.svg" width="49%" alt="Wifi-Password-Crack"></picture></a>&nbsp;<a href="https://github.com/Arturo254/Awesomewm-Arch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-awesomewm-arch-dark.svg"><img src="assets/project-awesomewm-arch-light.svg" width="49%" alt="Awesomewm-Arch"></picture></a>
+
+<a href="https://github.com/Arturo254/Mac-OS-Theme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mac-os-theme-dark.svg"><img src="assets/project-mac-os-theme-light.svg" width="49%" alt="Mac-OS-Theme"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
