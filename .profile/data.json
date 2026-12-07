@@ -1,7 +1,7 @@
 {
- "key": "21166cfe",
+ "key": "13606af7",
  "stars": 292,
- "contributions": 238,
+ "contributions": 231,
  "repos": 61,
  "followers": 446,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 4
  },
  "pins": [
