@@ -1,6 +1,6 @@
 {
- "key": "13606af7",
- "stars": 292,
+ "key": "7c8770f5",
+ "stars": 291,
  "contributions": 231,
  "repos": 61,
  "followers": 446,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -137,7 +141,7 @@
    "url": "https://github.com/Arturo254/OpenTune-Web",
    "text": "OpenTune Official Website",
    "fork": false,
-   "stars": 102,
+   "stars": 101,
    "language": "HTML",
    "topics": [
     "html5",
@@ -191,7 +195,7 @@
    "url": "https://github.com/Arturo254/OpenTune-Web",
    "text": "OpenTune Official Website",
    "fork": false,
-   "stars": 102,
+   "stars": 101,
    "language": "HTML",
    "topics": [
     "html5",
