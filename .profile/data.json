@@ -1,8 +1,8 @@
 {
- "key": "4152f472",
- "stars": 294,
- "contributions": 231,
- "repos": 61,
+ "key": "fae6cd03",
+ "stars": 295,
+ "contributions": 233,
+ "repos": 62,
  "followers": 448,
  "languages": [
   [
@@ -19,19 +19,19 @@
   ],
   [
    "HTML",
-   630992
+   632229
   ],
   [
    "JavaScript",
    622886
   ],
   [
-   "Python",
-   513338
+   "TypeScript",
+   570536
   ],
   [
-   "Vue",
-   259588
+   "Python",
+   513338
   ]
  ],
  "days": [
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 4
  },
  "pins": [
@@ -158,7 +162,7 @@
    "url": "https://github.com/Arturo254/Wifi-Password-Crack",
    "text": "Herramienta en python para sacar la contraseña del wifi en WINDOWS",
    "fork": false,
-   "stars": 12,
+   "stars": 13,
    "language": null,
    "topics": []
   },
@@ -221,7 +225,7 @@
    "url": "https://github.com/Arturo254/Wifi-Password-Crack",
    "text": "Herramienta en python para sacar la contraseña del wifi en WINDOWS",
    "fork": false,
-   "stars": 12,
+   "stars": 13,
    "language": null,
    "topics": []
   },
@@ -707,6 +711,15 @@
    "fork": false,
    "stars": 1,
    "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "notas-biblicas-scriptorium.",
+   "url": "https://github.com/Arturo254/notas-biblicas-scriptorium.",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {
