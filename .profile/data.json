@@ -1,6 +1,6 @@
 {
- "key": "f7f249db",
- "stars": 295,
+ "key": "fc784618",
+ "stars": 296,
  "contributions": 235,
  "repos": 62,
  "followers": 449,
@@ -123,16 +123,20 @@
    {
     "c": 0,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 4
  },
  "pins": [
@@ -238,7 +242,7 @@
    "url": "https://github.com/Arturo254/Fb-Report",
    "text": "Fb-Report es una herramienta programada en python para reportar cuentas de Facebook mediante bots Automatizados",
    "fork": false,
-   "stars": 12,
+   "stars": 13,
    "language": null,
    "topics": []
   },
