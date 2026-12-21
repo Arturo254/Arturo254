@@ -1,6 +1,6 @@
 {
- "key": "66cfdf1f",
- "stars": 297,
+ "key": "f64a2ffc",
+ "stars": 296,
  "contributions": 235,
  "repos": 62,
  "followers": 449,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -203,7 +207,7 @@
    "url": "https://github.com/Arturo254/opentune_desktop",
    "text": "Un cliente de YouTube Music con Material Design 3, para Windows y Linux",
    "fork": false,
-   "stars": 17,
+   "stars": 16,
    "language": "Dart",
    "topics": []
   },
