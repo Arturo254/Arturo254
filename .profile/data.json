@@ -1,6 +1,6 @@
 {
- "key": "43046e5b",
- "stars": 296,
+ "key": "4d1e7e85",
+ "stars": 297,
  "contributions": 235,
  "repos": 62,
  "followers": 449,
@@ -560,6 +560,15 @@
    "topics": []
   },
   {
+   "name": "notas-biblicas-scriptorium.",
+   "url": "https://github.com/Arturo254/notas-biblicas-scriptorium.",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "build-HM",
    "url": "https://github.com/Arturo254/build-HM",
    "text": "Repository for building HM",
@@ -715,15 +724,6 @@
    "fork": false,
    "stars": 1,
    "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "notas-biblicas-scriptorium.",
-   "url": "https://github.com/Arturo254/notas-biblicas-scriptorium.",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
